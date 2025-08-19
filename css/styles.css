@@ -1,0 +1,848 @@
+/* Estilos generales */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilos para la página de login */
+.login-body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card-body {
+    border-radius: 15px;
+}
+
+/* Estilos para el dashboard */
+.sidebar {
+    background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+    min-height: 100vh;
+    color: white;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    transform: translateX(5px);
+}
+
+.sidebar .nav-link i {
+    width: 20px;
+    margin-right: 10px;
+}
+
+.main-content {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Estilos para las tarjetas de estadísticas */
+.stat-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card .icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+/* Estilos para tablas */
+.table-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+}
+
+/* Estilos para formularios */
+.form-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+/* Estilos para botones */
+.btn-custom {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Estilos para modales */
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+/* Estilos para notificaciones */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1050;
+    min-width: 300px;
+}
+
+.alert {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Estilos para badges de estado */
+.badge {
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.badge-pendiente {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge-en-proceso {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.badge-finalizada {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.badge-espera {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* Estilos para el header */
+.main-header {
+    background: white;
+    border-bottom: 1px solid #dee2e6;
+    padding: 15px 0;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+/* Estilos para la búsqueda */
+.search-container {
+    position: relative;
+}
+
+.search-container .form-control {
+    padding-left: 40px;
+    border-radius: 25px;
+}
+
+.search-container .search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+}
+
+/* Estilos para paginación */
+.pagination {
+    justify-content: center;
+}
+
+.page-link {
+    border-radius: 8px;
+    margin: 0 2px;
+    border: none;
+    color: #007bff;
+}
+
+.page-link:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+/* Estilos para responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 250px;
+        z-index: 1000;
+        transition: left 0.3s ease;
+    }
+    
+    .sidebar.show {
+        left: 0;
+    }
+    
+    .main-content {
+        margin-left: 0;
+    }
+    
+    .stat-card {
+        margin-bottom: 20px;
+    }
+}
+
+/* Estilos para animaciones */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos para el loader */
+.loader {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Estilos para tooltips personalizados */
+.custom-tooltip {
+    position: relative;
+    cursor: help;
+}
+
+.custom-tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.custom-tooltip:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Estilos para el modal de vista previa de fotos */
+#fotoPreviewModal {
+    z-index: 1060 !important;
+}
+
+#fotoPreviewModal .modal-dialog {
+    z-index: 1061 !important;
+}
+
+#fotoPreviewModal .modal-content {
+    z-index: 1062 !important;
+}
+
+/* Estilos para fotografías de evidencia */
+.fotos-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    border: 2px dashed #dee2e6;
+    min-height: 120px;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.fotos-container:hover {
+    border-color: #007bff;
+    background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.1);
+}
+
+.foto-item {
+    position: relative;
+    display: inline-block;
+    margin: 5px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.foto-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.foto-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.foto-item:hover img {
+    filter: brightness(1.1);
+}
+
+.foto-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+    border-radius: 12px;
+}
+
+.foto-item:hover .foto-overlay {
+    opacity: 1;
+}
+
+.foto-overlay i {
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* Estilos para el modal de finalización */
+.finalizar-reparacion-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 16px;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.foto-evidence-header {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.foto-evidence-header h6 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.foto-evidence-header i {
+    font-size: 1.3rem;
+    margin-right: 8px;
+}
+
+.foto-instructions {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 15px 0;
+    color: #856404;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.foto-instructions i {
+    color: #f39c12;
+    margin-right: 6px;
+}
+
+/* Estilos para el contenedor de información de reparación */
+.reparacion-info-container {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.reparacion-info-container .row {
+    margin: 0;
+}
+
+.reparacion-info-container .col-md-6 {
+    padding: 10px 15px;
+}
+
+.reparacion-info-container strong {
+    color: #495057;
+    font-weight: 600;
+}
+
+.reparacion-info-container .badge {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Estilos para botones del modal */
+.modal-footer .btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.modal-footer .btn-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    border: none;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.modal-footer .btn-success:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(40, 167, 69, 0.4);
+}
+
+.modal-footer .btn-secondary {
+    background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+    border: none;
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+.modal-footer .btn-secondary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(108, 117, 125, 0.4);
+}
+
+/* Estilos para el alert de confirmación */
+.alert-info {
+    background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+    border: 1px solid #bee5eb;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(13, 202, 240, 0.1);
+}
+
+.alert-info i {
+    color: #0c5460;
+}
+
+/* Estilos para el separador */
+.modal-body hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, #dee2e6 50%, transparent 100%);
+    margin: 25px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .fotos-container {
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .foto-placeholder {
+        width: 120px;
+        height: 120px;
+        padding: 10px;
+    }
+    
+    .foto-placeholder i {
+        font-size: 2rem;
+    }
+    
+    .foto-placeholder span {
+        font-size: 0.8rem;
+    }
+    
+    .foto-item img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .reparacion-info-container {
+        padding: 15px;
+    }
+    
+    .reparacion-info-container .col-md-6 {
+        padding: 8px 10px;
+    }
+}
+
+/* Estilos para la sección de materiales de reparación en ventas */
+#materialesReparacionSection {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    margin-bottom: 20px;
+}
+
+#materialesReparacionSection .form-label {
+    color: #495057;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#materialesReparacionSection .alert-info {
+    background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+    border: 1px solid #bee5eb;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+}
+
+#materialesReparacionCliente {
+    background: white;
+    border: 1px solid #dee2e6 !important;
+    border-radius: 8px;
+    max-height: 250px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #adb5bd #f8f9fa;
+}
+
+#materialesReparacionCliente::-webkit-scrollbar {
+    width: 6px;
+}
+
+#materialesReparacionCliente::-webkit-scrollbar-track {
+    background: #f8f9fa;
+    border-radius: 3px;
+}
+
+#materialesReparacionCliente::-webkit-scrollbar-thumb {
+    background: #adb5bd;
+    border-radius: 3px;
+}
+
+#materialesReparacionCliente::-webkit-scrollbar-thumb:hover {
+    background: #6c757d;
+}
+
+.material-card {
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.material-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: #007bff;
+}
+
+.material-card .card-body {
+    padding: 12px;
+}
+
+.material-card .text-primary {
+    color: #007bff !important;
+    font-weight: 600;
+}
+
+.material-card .badge-sm {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+}
+
+.material-card .btn-sm {
+    padding: 4px 8px;
+    font-size: 0.875rem;
+}
+
+.material-card .btn-outline-primary:hover {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: white;
+}
+
+/* Los estilos de badges están definidos arriba en la sección principal */
+
+/* Responsive design para materiales */
+@media (max-width: 768px) {
+    #materialesReparacionCliente {
+        max-height: 200px;
+    }
+    
+    .material-card .card-body {
+        padding: 8px;
+    }
+    
+    .material-card .row .col-md-4,
+    .material-card .row .col-md-3,
+    .material-card .row .col-md-2 {
+        margin-bottom: 5px;
+    }
+    
+    .material-card .text-end {
+        text-align: center !important;
+    }
+}
+
+/* Estilos para el buscador de clientes */
+.cliente-item:hover {
+    background-color: #f8f9fa;
+}
+
+.cliente-item:last-child {
+    border-bottom: none !important;
+}
+
+#clientesDropdown {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dee2e6;
+}
+
+.cliente-item .fw-bold {
+    color: #495057;
+}
+
+.cliente-item small {
+    font-size: 0.875em;
+}
+
+.cliente-item {
+    transition: background-color 0.2s ease;
+}
+
+/* Estilos para el icono de notificaciones */
+#notificacionesDropdown {
+    color: #6c757d;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#notificacionesDropdown:hover {
+    color: #007bff;
+    background-color: rgba(0, 123, 255, 0.1);
+    transform: scale(1.1);
+}
+
+#notificacionesDropdown:focus {
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+#notificacionesBadge {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.5rem;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+#notificacionesList {
+    border: none;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+}
+
+.notificacion-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f3f4;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.notificacion-item:hover {
+    background-color: #f8f9fa;
+}
+
+.notificacion-item:last-child {
+    border-bottom: none;
+}
+
+.notificacion-item.leida {
+    opacity: 0.7;
+}
+
+.notificacion-item .notificacion-titulo {
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+}
+
+.notificacion-item .notificacion-mensaje {
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+
+.notificacion-item .notificacion-tiempo {
+    color: #adb5bd;
+    font-size: 0.75rem;
+}
+
+.notificacion-item .notificacion-tipo {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.notificacion-item .notificacion-tipo.venta {
+    background-color: #28a745;
+}
+
+.notificacion-item .notificacion-tipo.reparacion {
+    background-color: #ffc107;
+}
+
+.notificacion-item .notificacion-tipo.stock {
+    background-color: #dc3545;
+}
+
+.notificacion-item .notificacion-tipo.sistema {
+    background-color: #007bff;
+}
+
+/* Responsive para notificaciones */
+@media (max-width: 768px) {
+    #notificacionesList {
+        width: 280px !important;
+        max-height: 300px !important;
+    }
+    
+    .notificacion-item {
+        padding: 10px 12px;
+    }
+    
+    .notificacion-item .notificacion-titulo {
+        font-size: 0.85rem;
+    }
+    
+    .notificacion-item .notificacion-mensaje {
+        font-size: 0.8rem;
+    }
+}
